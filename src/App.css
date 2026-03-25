@@ -1,0 +1,372 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.roboto-regular {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+
+#root {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+img, video {
+    width: 100%;    
+}
+
+.perfil {
+    width: 15%;
+    position: relative;
+    left: 300px;
+    top: 50px; 
+}
+
+.titulo {
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 45px;
+    letter-spacing: 1px;
+    color: gold;
+    text-align: center;
+    z-index: 100;
+    padding: 20px;
+}
+
+ul {
+    list-style-type: none;
+}
+
+figure.logo {
+    width: 10%;
+}
+
+.catalogo {
+    width: 40%;
+}
+
+.redes {
+    width: 20%;
+}
+
+.alternativas {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+header.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: black;
+}
+
+.sociales {
+    display: flex;
+}
+
+ul.opciones {
+    display: flex;
+    justify-content: space-around;
+}
+
+ul.opciones li a, ul.sociales li a {
+    color: gold;
+    padding: 10px 20px;
+    font-size: 19px;
+    display: block;
+}
+
+ul.opciones li a:hover, ul.sociales li a:hover {
+    color: black;
+    background-color: gold;
+    border-radius: 20px;
+}
+
+button {
+    background-color: #444;
+    color: gold;
+    padding: 10px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    border: 1px solid #666;
+    border-radius: 10px;
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+button:hover {
+    background-color: gold;
+    color: #444;
+    border: 2px solid gold;
+    font-size: 19px;
+    transition: all 1s ease-in-out;
+    transform: scale(1);
+    cursor: pointer;
+}
+
+.boton {
+    color: black;
+    padding: 30px;
+    background-color: gold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    text-align: center;
+    display: block;
+    margin: auto;
+    margin-top: 50px;
+    margin-bottom: 100px;
+    border: none;
+    border-radius: 10px;
+}
+
+.boton:hover {
+    color: gold;
+    background-color: black;
+    border: 2px solid gold;
+    border-radius: 20px;
+    font-size: 30.5px;
+    box-shadow: 0px 0px 50px gold;
+    transition: all 1s ease-in-out;
+    transform: scale(1);
+    letter-spacing: 4.5px;
+}
+
+nav.texto2 {
+    text-align: left;
+    position: relative;
+    top: -300px;
+    left: 600px;
+    color: gold;
+}
+
+/* Estilos para el video de fondo */
+.videoFondo {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.videoFondo video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+.videoFondo .titulo {
+    position: relative;
+    z-index: 10;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.videoFondo .boton {
+    position: relative;
+    z-index: 10;
+}
+
+/* Estilos para portafolio */
+.perfumes {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.perfumes div {
+    width: 30%;
+    color: gold;
+    text-align: center;
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.perfumes img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* Estilos para las páginas de contenido */
+section > p,
+nav.texto2 p {
+    color: gold;
+    padding: 0 50px;
+    line-height: 1.6;
+}
+
+/* Ajustes para íconos */
+ion-icon {
+    font-size: 24px;
+    vertical-align: middle;
+}
+/* Estilos para sección de perfumes destacados */
+.perfumes-destacados {
+    background-color: #0a0a0a;
+    padding: 60px 40px;
+    margin-top: -50px;
+}
+
+.subtitulo {
+    font-size: 38px;
+    color: gold;
+    text-align: center;
+    margin-bottom: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.descripcion-perfumes {
+    text-align: center;
+    color: #d4af37;
+    font-size: 18px;
+    margin-bottom: 50px;
+    font-style: italic;
+}
+
+.grid-perfumes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.card-perfume {
+    background: linear-gradient(145deg, #1a1a1a, #0d0d0d);
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    border: 1px solid #2a2a2a;
+}
+
+.card-perfume:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.3);
+    border-color: gold;
+}
+
+.imagen-perfume {
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+}
+
+.imagen-perfume img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card-perfume:hover .imagen-perfume img {
+    transform: scale(1.1);
+}
+
+.info-perfume {
+    padding: 20px;
+    text-align: center;
+}
+
+.info-perfume h3 {
+    color: gold;
+    font-size: 20px;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.info-perfume .marca {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-perfume .precio {
+    color: #d4af37;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.btn-comprar {
+    background: linear-gradient(135deg, gold 0%, #d4af37 100%);
+    color: black;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-comprar:hover {
+    background: linear-gradient(135deg, #d4af37 0%, gold 100%);
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(212, 175, 55, 0.4);
+}
+
+/* Responsive para tablets */
+@media (max-width: 1024px) {
+    .grid-perfumes {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+    .grid-perfumes {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .perfumes-destacados {
+        padding: 40px 20px;
+    }
+    
+    .subtitulo {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    .grid-perfumes {
+        grid-template-columns: 1fr;
+    }
+}
